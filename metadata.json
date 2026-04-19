@@ -1,0 +1,6 @@
+{
+  "name": "Toserba Kita Inventory",
+  "description": "A lightweight inventory management system for Toserba with Master Items, Stock Logs, and a Real-time Dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
